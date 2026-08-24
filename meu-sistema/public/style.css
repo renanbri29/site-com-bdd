@@ -1,0 +1,33 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+.container {
+    max-width: 500px;
+    margin: 50px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+input,
+button {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+}
+
+.aluno {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
